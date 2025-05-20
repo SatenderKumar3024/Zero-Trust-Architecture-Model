@@ -1,9 +1,5 @@
 # Zero Trust Architecture Model
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
-
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/satender-kumars-projects-f3d3d991/v0-zero-trust-architecture-model)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/qw77pzEGF7n)
 
 ## Overview
 
@@ -14,13 +10,10 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/satender-kumars-projects-f3d3d991/v0-zero-trust-architecture-model](https://vercel.com/satender-kumars-projects-f3d3d991/v0-zero-trust-architecture-model)**
-
 ## Build your app
 
 Continue building your app on:
 
-**[https://v0.dev/chat/projects/qw77pzEGF7n](https://v0.dev/chat/projects/qw77pzEGF7n)**
 
 ## How It Works
 
